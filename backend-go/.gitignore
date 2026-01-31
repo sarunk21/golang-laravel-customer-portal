@@ -1,0 +1,15 @@
+# Binaries
+main
+main.exe
+
+# Environment
+.env
+
+# IDE
+.vscode
+.idea
+
+# OS
+.DS_Store
+Thumbs.db
+payload.json
